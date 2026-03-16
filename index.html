@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Maya Tomidei</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+</head>
+<body>
+
+    <div class="blue-line"></div>
+
+    <!-- MENU HAMBURGUESA -->
+    <div class="menu-icon" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <!-- MENU -->
+    <nav id="menu">
+        <a href="#" onclick="openAbout()">ABOUT ME</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main class="container">
+
+        <div class="image-box">
+            <img src="foto.jpeg" alt="Imagen principal">
+        </div>
+
+        <div class="text-box">
+            <h1>MAYA<br>TOMIDEI</h1>
+        </div>
+
+    </main>
+
+<!-- ABOUT ME (NO TOQUÉ NADA) -->
+<div id="about" class="about-overlay">
+  <div class="about-box">
+    <h2>ABOUT ME</h2>
+    <p>
+      I'm a creative person with a strong appreciation for art.
+      I'm passionate about design, fashion, and visual expression,
+      and I enjoy exploring new ways to present ideas with style
+      and originality. I'm also interested in Italian culture and
+      in creating projects that bring people together.
+    </p>
+    <button onclick="closeAbout()">Close</button>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JS -->
+    <script defer src="js/menu.js"></script>
+</head>
+<body>
+
+<!-- CONTACT FORM -->
+<div class="contact-box">
+    <h2>Contact Me</h2>
+
+    <form onsubmit="sendMessage(event)">
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <!-- BOTON REGRESAR -->
+    <button class="back-btn" onclick="window.location.href='index.html'">
+    Go back to main page
+    </button>
+</div>
+
+<!-- POPUP MESSAGE -->
+<div id="messageBox" class="about-overlay">
+  <div class="about-box">
+    <h2>Message Sent</h2>
+    <p>Thank you, your message was sent successfully!</p>
+    <button onclick="closeMessage()">Close</button>
+  </div>
+</div>
+
+</body>
+</html>

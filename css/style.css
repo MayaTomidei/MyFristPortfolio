@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background-color: white;
+    height: 100vh;
+}
+
+/* LÍNEA AZUL */
+.blue-line {
+    position: fixed;
+    left: 20px;
+    top: 0;
+    width: 3px;
+    height: 100vh;
+    background-color: #ffffff;
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    padding-left: 80px;
+}
+
+/* IMAGEN */
+.image-box {
+    border: 2px solid #000000;
+    padding: 10px;
+}
+
+.image-box img {
+    width: 500px;
+    display: block;
+}
+
+/* TEXTO */
+.text-box {
+    margin-left: 150px;
+}
+
+.text-box h1 {
+    font-size: 70px;
+    font-weight: 300;
+    letter-spacing: 4px;
+    color: black;
+}
+
+/* MENÚ HAMBURGUESA */
+.menu-icon {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+}
+
+.menu-icon div {
+    width: 25px;
+    height: 3px;
+    background-color: black;
+    margin: 5px 0;
+}
+
+/* MENÚ DESPLEGABLE */
+nav {
+    position: absolute;
+    top: 70px;
+    right: 30px;
+    border: 1px solid black;
+    background-color: white;
+    display: none;
+    flex-direction: column;
+}
+
+nav a {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    background-color: #eee;
+}
+
+/* ABOUT OVERLAY */
+.about-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 20;
+}
+
+.about-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    width: 400px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.about-box h2 {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-box p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.about-box button {
+    margin-top: 20px;
+    background: none;
+    border: 1px solid black;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* SKILLS SECTION */
+.skills-section {
+    width: 100%;
+    padding: 100px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.skills-title {
+    font-size: 28px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 60px;   /* baja el título */
+    margin-bottom: 40px;
+}
+
+/* RECTÁNGULOS DE SKILLS GRANDES */
+.skill-card {
+    width: 80%;
+    background-color: #9b9b9b;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    gap: 20px;
+}
+
+/* SI YA NO QUIERES FOTOS */
+.skill-card img {
+    display: none;
+}
+
+.skill-card p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* CONTACT PAGE */
+.contact-box {
+    width: 400px;
+    margin: 100px auto;
+    padding: 40px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid black;
+    font-size: 14px;
+}
+
+.contact-box textarea {
+    height: 120px;
+}
+
+.contact-box button {
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.contact-box button:hover {
+    background: #333;
+}
+/* BOTON REGRESAR (igual estilo About Me) */
+.back-btn {
+    margin-top: 20px;
+    background: none;
+    border: 1px solid black;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.back-btn:hover {
+    background: black;
+    color: white;
+}
